@@ -7,5 +7,6 @@ PWA Resources
 - [Local Forage](https://github.com/localForage/localForage)
 - [Mozilla's SSL Generator](https://mozilla.github.io/server-side-tls/ssl-config-generator/)
 - [Google's Service Workers Deep Dive](https://developers.google.com/web/fundamentals/primers/service-workers/lifecycle)
+- [Deep dive on push notification](https://developers.google.com/web/fundamentals/push-notifications/)
 - [Workbox](https://developers.google.com/web/tools/workbox/)
 - [Immediate Control: Updating a Service Worker](https://developers.google.com/web/tools/workbox/)
