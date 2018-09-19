@@ -1,7 +1,3 @@
-Welcome to the react-node-typescript-template wiki!
-
-PWA Resources
-
 - [Is service worker ready](https://jakearchibald.github.io/isserviceworkerready/)
 - [IndexDB API](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API)
 - [Local Forage](https://github.com/localForage/localForage)
