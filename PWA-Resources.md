@@ -13,3 +13,6 @@
 ## Push Notifications
 - [Deep dive on push notification](https://developers.google.com/web/fundamentals/push-notifications/)
 
+## Debugging / Monitoring
+- [Lighthouse extension to monitor PWA quality](https://developers.google.com/web/tools/lighthouse/)
+
