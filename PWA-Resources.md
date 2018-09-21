@@ -16,3 +16,6 @@
 ## Debugging / Monitoring
 - [Lighthouse extension to monitor PWA quality](https://developers.google.com/web/tools/lighthouse/)
 - [PWA Checklist](https://developers.google.com/web/progressive-web-apps/checklist)
+
+## Web App Manifest
+- [App Manifest](https://developers.google.com/web/fundamentals/web-app-manifest/)
