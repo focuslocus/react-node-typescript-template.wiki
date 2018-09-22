@@ -12,6 +12,8 @@
 
 ## Push Notifications
 - [Deep dive on push notification](https://developers.google.com/web/fundamentals/push-notifications/)
+- [Integrating Push](https://developers.google.com/web/ilt/pwa/lab-integrating-web-push)
+- [Push API](https://developer.mozilla.org/en-US/docs/Web/API/Push_API)
 
 ## Debugging / Monitoring
 - [Lighthouse extension to monitor PWA quality](https://developers.google.com/web/tools/lighthouse/)
