@@ -9,6 +9,7 @@
 - [IndexDB API](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API)
 - [Local Forage](https://github.com/localForage/localForage)
 - [Mozilla's SSL Generator](https://mozilla.github.io/server-side-tls/ssl-config-generator/)
+- 
 
 ## Push Notifications
 - [Deep dive on push notification](https://developers.google.com/web/fundamentals/push-notifications/)
@@ -18,6 +19,7 @@
 ## Debugging / Monitoring
 - [Lighthouse extension to monitor PWA quality](https://developers.google.com/web/tools/lighthouse/)
 - [PWA Checklist](https://developers.google.com/web/progressive-web-apps/checklist)
+- [Redirecting HTTP to HTTPS](https://developers.google.com/web/tools/lighthouse/audits/http-redirects-to-https)
 
 ## Web App Manifest
 - [App Manifest](https://developers.google.com/web/fundamentals/web-app-manifest/)
