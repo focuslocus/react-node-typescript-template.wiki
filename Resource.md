@@ -1,1 +1,0 @@
-[Npm Trends](https://www.npmtrends.com/)
