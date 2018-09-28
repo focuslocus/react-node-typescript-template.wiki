@@ -1,0 +1,4 @@
+| Problem   |      Solution      | Info/Resource |
+|----------|-------------|------|
+| Page flickering | Navigate to `Application` tab of Chrome Dev Tools > `Clear Storage` on left hand side > Click `Clear site data` at the bottom | N/A |
+| `Could not find a declaration file for module` | If it is a third party module, try `npm install -D @types/module-name`. If it does not exist, try adding a declaration statement to `src/types/vender.d.ts` following the example already in the file.  If the module is your own, adding an `import/export` statement should resolve the issue. | Typescript modules require a type declaration file `d.ts` . See [this](https://stackoverflow.com/questions/41292559/could-not-find-a-declaration-file-for-module-module-name-path-to-module-nam) for more context and solutions |
