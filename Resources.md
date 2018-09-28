@@ -1,4 +1,9 @@
 # Using Typescript with x
+- [Typescript Deep Dive](https://basarat.gitbooks.io/typescript/content/)
+- [TS with React/Webpack](http://www.typescriptlang.org/docs/handbook/react-&-webpack.html)
+- [Reference implementation of Todo-App w/ TS+React](https://github.com/piotrwitek/typesafe-actions-todo-app)
+- [TS with Jest](https://kulshekhar.github.io/ts-jest/user/babel7-or-ts)
+- [TS with Node](https://github.com/Microsoft/TypeScript-Node-Starter)
 
 # Progressive Web App
 ### Service Workers
